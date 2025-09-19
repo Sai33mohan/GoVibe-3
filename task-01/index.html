@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GoVibe</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="main-left">
+      <img src="main-logo.png" alt="GoVibe Logo" class="logo-img" />
+    </div>
+    <div class="main-right navigation">
+      <nav>
+        <ul class="nav">
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#register">Register</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-left">
+      <img src="task1-img3.jpg" alt="Travel Adventure" class="main-img" />
+    </div>
+    <div class="hero-right">
+      <h1>Your Next Trip Awaits</h1>
+      <p class="main-description">
+        GoVibe is built for explorers who chase vibes and unforgettable memories. 
+        Travel isn’t just about destinations—it’s about the energy, the people you meet, and the stories you bring back.
+      </p>
+      <button class="btn" id="start-btn">Start One!</button>
+    </div>
+  </section>
+
+  <!-- Choose Destination -->
+  <section class="select-destination">
+    <h1 class="choose-destination-heading">Choose your destination!</h1>
+  </section>
+
+  <!-- Destination Grid -->
+  <aside class="destinations">
+    <div>
+      <img src="dubai2.avif" alt="Dubai" class="destination" />
+      <p class="destination-name">Dubai</p>
+    </div>
+    <div>
+      <img src="bali2.avif" alt="Bali" class="destination" />
+      <p class="destination-name">Bali</p>
+    </div>
+    <div>
+      <img src="swis.avif" alt="Switzerland" class="destination" />
+      <p class="destination-name">Switzerland</p>
+    </div>
+    <div>
+      <img src="goa.avif" alt="Goa" class="destination" />
+      <p class="destination-name">Goa</p>
+    </div>
+  </aside>
+
+<section class="destination-info">
+
+  <!-- Destination 1 -->
+  <div class="destination-row">
+    <div class="destination-img">
+      <img src="dubai-dest.avif" alt="Dubai Skyline">
+    </div>
+    <div class="destination-text">
+      <h2>Dubai</h2>
+      <p class="tagline">Where luxury meets adventure</p>
+      <p>
+        Dubai is a city of superlatives — home to the world’s tallest building, luxurious resorts, 
+        vibrant souks, and exciting desert safaris. 
+      </p>
+      <ul>
+        <li>✨ Burj Khalifa Visit</li>
+        <li>🏜️ Desert Safari</li>
+        <li>🚤 Dhow Cruise Dinner</li>
+        <li>🛍️ Dubai Mall Shopping</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Destination 2 -->
+  <div class="destination-row reverse">
+    <div class="destination-img">
+      <img src="bali-dest.avif" alt="Bali Beaches">
+    </div>
+    <div class="destination-text">
+      <h2>Bali</h2>
+      <p class="tagline">Island of Gods & Serenity</p>
+      <p>
+        Bali offers rice terraces, temples, tropical beaches, and a deep cultural heritage, 
+        making it the ultimate paradise for both adventure seekers and peace lovers.
+      </p>
+      <ul>
+        <li>🌅 Uluwatu Temple Sunset</li>
+        <li>🐠 Snorkeling in Nusa Penida</li>
+        <li>💆 Balinese Spa</li>
+        <li>🌋 Mount Batur Trek</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Destination 3 -->
+  <div class="destination-row">
+    <div class="destination-img">
+      <img src="switzerland-dest.avif" alt="Swiss Alps">
+    </div>
+    <div class="destination-text">
+      <h2>Switzerland</h2>
+      <p class="tagline">The land of Alps & Chocolates</p>
+      <p>
+        Snowy mountains, scenic lakes, chocolate factories, and picturesque villages make 
+        Switzerland a fairy-tale destination for travelers.
+      </p>
+      <ul>
+        <li>🚞 Jungfrau Train Ride</li>
+        <li>⛵ Lake Geneva Cruise</li>
+        <li>⛷️ Skiing in the Alps</li>
+        <li>🍫 Chocolate Tasting</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Destination 4 -->
+  <div class="destination-row reverse">
+    <div class="destination-img">
+      <img src="goa-dest.avif" alt="Goa Beach">
+    </div>
+    <div class="destination-text">
+      <h2>Goa</h2>
+      <p class="tagline">India’s Party Capital</p>
+      <p>
+        Goa is a vibrant blend of beaches, nightlife, Portuguese heritage, and tropical 
+        vibes — perfect for relaxation and adventure.
+      </p>
+      <ul>
+        <li>🏄 Water Sports</li>
+        <li>🎶 Baga Beach Party</li>
+        <li>🌿 Spice Plantation Tour</li>
+        <li>⛪ Old Goa Churches</li>
+      </ul>
+    </div>
+  </div>
+
+</section>
+
+
+  </section>
+
+  <!-- Panels (About, Register, Contact) -->
+  <section id="about-panel" class="about-panel">
+    <div class="about-content">
+      <h2>About GoVibe</h2>
+      <p>We turn every trip into an unforgettable journey. Our mission is to connect people with the vibes, cultures, and stories that make traveling special.</p>
+      <h3>Our Services</h3>
+      <ul>
+        <li>✈️ Custom Travel Packages</li>
+        <li>🏨 Hotel Recommendations</li>
+        <li>🚗 Local Transport Assistance</li>
+        <li>🎉 Exclusive Events</li>
+      </ul>
+      <button id="close-about" class="close-btn">Close</button>
+    </div>
+  </section>
+
+  <section id="register-panel" class="register-panel">
+    <div class="register-content">
+      <h2>Register with GoVibe</h2>
+      <form id="register-form">
+        <input type="text" id="name" placeholder="Full Name" required />
+        <input type="email" id="email" placeholder="Email Address" required />
+        <input type="tel" id="phone" placeholder="Phone Number" required />
+        <button type="submit" class="submit-btn">Register</button>
+      </form>
+      <button id="close-register" class="close-btn">Close</button>
+    </div>
+  </section>
+
+  <section id="contact-panel" class="contact-panel">
+    <div class="contact-content">
+      <h2>Contact Us</h2>
+      <form id="contact-form">
+        <input type="text" id="contact-name" placeholder="Your Name" required />
+        <input type="email" id="contact-email" placeholder="Your Email" required />
+        <textarea id="contact-message" placeholder="Your Message" rows="4" required></textarea>
+        <button type="submit" class="submit-btn">Send Message</button>
+      </form>
+      <div class="contact-info">
+        <p>📍 Bangalore, India</p>
+        <p>📞 +91 98765 43210</p>
+        <p>✉️ support@govibe.com</p>
+      </div>
+      <button id="close-contact" class="close-btn">Close</button>
+    </div>
+  </section>
+  <section>
+    <div class="planing">
+      <h3 class="planing-head">trip planings</h3>
+      <p class="planing-desclimber">Based on the number of peoples,days and places we want to explore depends on the price of the budget.</p>
+      <div class="planing-card">
+        <div class="plan plan-2">
+          <h3>2-peoples plan</h3>
+          <ul>
+          <li>No of days</li>
+          <li>Stay Type</li>
+          <li>Transportation</li>
+          <li>Meals Included</li>
+          <li>Special Activities</li>
+          <button><li>Book Now</li></button>
+          </ul>
+        </div>
+        <div class="plan plan-3">
+           <h3>3-peoples plan</h3>
+          <ul>
+          <li>No of days</li>
+          <li>Stay Type</li>
+          <li>Transportation</li>
+          <li>Meals Included</li>
+          <li>Special Activities</li>
+          <button><li>Book Now</li></button>
+          </ul>
+        </div>
+        <div class="plan plan-4">
+            <h3>4-peoples plan</h3>
+          <ul>
+          <li>No of days</li>
+          <li>Stay Type</li>
+          <li>Transportation</li>
+          <li>Meals Included</li>
+          <li>Special Activities</li>
+          <button><li>Book Now</li></button>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
